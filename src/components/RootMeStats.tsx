@@ -29,7 +29,7 @@ export function RootMeStats() {
         setData({
           score: json.score,
           position: json.position,
-          challenges_validates: json.validations?.length || 0
+          challenges_validates: json.validations_count ?? json.validations?.length ?? 0
         })
       } catch (err) {
         setError('Données indisponibles')

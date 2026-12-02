@@ -1,11 +1,14 @@
 import { useEffect, useState } from 'react'
 
+const NO_CUSTOM_CURSOR = typeof window !== 'undefined' && (window.matchMedia('(pointer: coarse)').matches || window.matchMedia('(prefers-reduced-motion: reduce)').matches)
+
 export function CustomCursor() {
   const [pos, setPos] = useState({ x: -100, y: -100 })
   const [clicking, setClicking] = useState(false)
   const [hovering, setHovering] = useState(false)
 
   useEffect(() => {
+    if (NO_CUSTOM_CURSOR) return
     document.body.style.cursor = 'none'
 
     const move = (e: MouseEvent) => setPos({ x: e.clientX, y: e.clientY })
@@ -40,6 +43,7 @@ export function CustomCursor() {
   const size = hovering ? 28 : clicking ? 14 : 20
   const color = '#00ff41'
 
+  if (NO_CUSTOM_CURSOR) return null
   return (
     <div
       style={{

@@ -11,7 +11,7 @@
     --secondary: 120 50% 5%;
     --secondary-foreground: 135 100% 50%;
     --muted: 120 40% 7%;
-    --muted-foreground: 135 60% 32%;
+    --muted-foreground: 135 45% 62%;
     --accent: 135 100% 65%;
     --accent-foreground: 120 60% 2%;
     --border: 135 80% 16%;
@@ -254,4 +254,8 @@ input:focus, textarea:focus {
   .cyber-card {
     @apply p-4;
   }
+}
+/* Respect du réglage « réduire les animations » du système */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
 }

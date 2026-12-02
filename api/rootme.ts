@@ -7,7 +7,7 @@ export default async function handler(_req: VercelRequest, res: VercelResponse) 
       headers: {
         'Accept': 'application/json',
         'Content-Type': 'application/json',
-        'Cookie': 'api_key=886940_47052075a26422c0148aaa882b31974eb708ecad220b6347862430655ee94e3f'
+        ...(process.env.ROOTME_API_KEY ? { 'Cookie': `api_key=${process.env.ROOTME_API_KEY}` } : {})
       }
     })
 
