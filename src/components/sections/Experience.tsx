@@ -60,7 +60,7 @@ const workExperiences: Experience[] = [
     icon: FaBriefcase,
     title: "Ingénieur Cybersécurité",
     organization: "Voltaire Group",
-    period: "sept. 2024 - aujourd'hui",
+    period: "sept. 2024 - sept. 2026",
     location: "Bidart, Nouvelle-Aquitaine",
     tasks: [
       "Élaboration et mise en œuvre de la cartographie complète du système d'information",
