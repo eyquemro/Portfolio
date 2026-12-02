@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { FaAward, FaShieldHalved } from 'react-icons/fa6'
+import { FaAward } from 'react-icons/fa6'
 import { RootMeStats } from '../RootMeStats'
 import { SiRootme, SiTryhackme } from 'react-icons/si'
 
@@ -20,14 +20,6 @@ const certifications = [
     status: "Validée",
     description: "Introduction aux concepts fondamentaux de la cybersécurité : types de menaces, principes de sécurité réseau et bonnes pratiques.",
     icon: FaAward
-  },
-  {
-    name: "CEH",
-    title: "Certified Ethical Hacker",
-    organization: "EC-Council",
-    status: "En cours",
-    description: "Certification axée sur les techniques de tests d'intrusion : reconnaissance, exploitation, post‑exploitation et méthodologies d'évaluation.",
-    icon: FaShieldHalved
   }
 
 ]
